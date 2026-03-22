@@ -1,0 +1,33 @@
+# config.yaml
+# -----------
+# Central configuration for the loan default prediction project.
+# Edit the paths and parameters here to match your local setup.
+# All Python scripts and the notebook read from this file via yaml.safe_load().
+
+# ----- Data paths -----
+data:
+  raw_dir:       "data/raw"          # Place your Kaggle CSV files here
+  processed_dir: "data/processed"   # Intermediate files are saved here
+
+# ----- Model training -----
+model:
+  models_dir:    "models"           # Trained .pkl files are saved here
+  test_size:     0.20               # 20% of data held out as test set
+  random_state:  42                 # Reproducibility seed
+  cv_folds:      3                  # Number of stratified k-fold cross-validation folds
+  n_iter_search: 10                 # RandomizedSearchCV iterations per model
+  use_smote:     true               # Apply SMOTE to training data to address class imbalance
+
+# ----- Plots -----
+plots:
+  save_dir:      "plots"            # All charts and figures saved here
+  top_n_features: 25                # Number of top features to show in importance plots
+
+# ----- Prediction / scoring -----
+prediction:
+  default_threshold: 0.30           # Probability cutoff for flagging a default risk
+  risk_tiers:
+    low:       0.10                 # Below this = Low Risk
+    medium:    0.25                 # 0.10 - 0.25 = Medium Risk
+    high:      0.50                 # 0.25 - 0.50 = High Risk
+                                    # Above 0.50  = Very High Risk

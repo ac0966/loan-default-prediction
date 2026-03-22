@@ -1,0 +1,67 @@
+# .gitignore
+# ----------
+# Files and folders that should never be committed to version control.
+
+# --- Raw data (too large for GitHub, download from Kaggle directly) ---
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.pkl
+
+# --- Trained model files (large binary files) ---
+models/*.pkl
+models/*.joblib
+
+# --- Generated plots (reproducible from notebook) ---
+# Uncomment the line below if you do NOT want to commit plots:
+# plots/
+
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# --- Jupyter notebook checkpoints ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Virtual environments ---
+venv/
+env/
+.env
+.venv
+ENV/
+
+# --- Distribution and packaging ---
+dist/
+build/
+*.egg-info/
+*.egg
+
+# --- OS-generated files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# --- IDE/editor files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Test coverage reports ---
+.coverage
+htmlcov/
+.pytest_cache/
+
+# --- Logs ---
+*.log
+logs/

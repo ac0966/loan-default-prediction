@@ -1,0 +1,36 @@
+# requirements.txt
+# -----------------
+# Install all dependencies with:
+#     pip install -r requirements.txt
+#
+# Python 3.9+ is recommended.
+
+# Core data science
+numpy>=1.23.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+scipy>=1.9.0
+
+# Imbalanced learning (SMOTE)
+imbalanced-learn>=0.10.0
+
+# Gradient boosting models
+xgboost>=1.7.0
+lightgbm>=3.3.0
+
+# Visualisation
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Notebook support
+jupyter>=1.0.0
+notebook>=6.5.0
+nbformat>=5.7.0
+
+# Utilities
+joblib>=1.2.0
+pyyaml>=6.0
+tqdm>=4.64.0
+
+# Optional: SHAP for model explainability
+# shap>=0.41.0
